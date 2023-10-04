@@ -5,7 +5,7 @@ We will learn how to run the tool pathPhynder and find the best path for ancient
 
 snp-sites -v -c -o Aln_mafft_taxa_references.vcf Aln_mafft_taxa_references.fa
 
-##make sure package stringr is installed
+## make sure package stringr is installed
 open R
 library(stringr)
 
