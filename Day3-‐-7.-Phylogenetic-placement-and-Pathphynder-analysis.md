@@ -65,7 +65,7 @@ pathPhynder -h
 
 mkdir pathphynder_results
 
-## Assign informative SNPs to tree branches: use condo activate day2
+## Assign informative SNPs to tree branches: use conda activate day2
 phynder -B -o /path_to_folder/branches.snp /path_to_folder/Mafft_All_BEAST4.nwk /path_to_folder/Mafft_All_references_fixed_consensus.vcf
 
 ## Use conda activate r
