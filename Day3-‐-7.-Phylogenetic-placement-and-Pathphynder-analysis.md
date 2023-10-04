@@ -3,7 +3,7 @@ We will learn how to run the tool pathPhynder and find the best path for ancient
 
 ## create VCF with snp-sites from multiple sequence alignment (MSA) file
 
-snp-sites -v -c -o Aln_mafft_taxa_references.vcf Aln_mafft_taxa_references.fa
+snp-sites -v -c -o Aln_mafft_taxa_references.vcf All_ref_only_realigned.fa
 
 ## make sure package stringr is installed
 open R
@@ -21,7 +21,7 @@ awk '{ if ($1 == "1") $1="consensus";}1' Aln_mafft_taxa_references_output.vcf | 
 
 ## Create consensus for MSA.fa and index it
 
-python /path_To_Script/get_consensus.txt Aln_mafft_taxa_references.fa Cons_Aln_mafft_taxa_references.fa
+python /path_To_Script/get_consensus.txt All_ref_only_realigned.fa Cons_Aln_mafft_taxa_references.fa
 
 bwa index Cons_Aln_mafft_taxa_references.fa
 
