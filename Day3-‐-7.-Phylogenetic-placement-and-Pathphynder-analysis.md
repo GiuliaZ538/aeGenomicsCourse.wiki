@@ -41,6 +41,8 @@ samtools view -c file.bam
 
 ## Install pathPhynder
 git clone https://github.com/ruidlpm/pathPhynder.git
+
+## make a new .bash_profile
 touch ~/.bash_profile
 vi ~/.bash_profile
 
